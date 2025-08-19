@@ -184,6 +184,8 @@ var ary_CharacterData = [
   [1, "Don't be Long",                        [0,0,0,0,0,0,0,0,0,0,1], "BMA/Different.jpg"],
   [1, "Hibana",                               [0,0,0,0,0,0,0,0,0,0,1], "BMA/Sense.jpg"],
   [1, "Zen",                                  [0,0,0,0,0,0,0,0,0,0,1], "BMA/Zen.jpg"],
+  [1, "Ready to Rock",                        [0,0,0,0,0,0,0,0,0,0,1], "BMA/RtR.jpg"],
+  [1, "What is justice?",                     [0,0,0,0,0,0,0,0,0,0,1], "BMA/Wis.jpg"],  
     
   [1, "Smile(Acoustic)",                      [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/Acoustic.jpg"],
   [1, "At the drop of a hat(Acoustic)",       [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/Acoustic.jpg"],
