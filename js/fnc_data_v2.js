@@ -196,6 +196,9 @@ var ary_CharacterData = [
   [1, "ENERGETIC",                            [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/ENE.jpg"],
   [1, "Days",                                 [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/ENE.jpg"],
   [1, "CAGE",                                 [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/ENE.jpg"],
+  [1, "SPIN",                                 [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/SPIN.jpg"],
+  [1, "ENTROPY",                              [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/SPIN.jpg"],
+  [1, "Spring ephemeral",                     [0,0,0,0,0,0,0,0,0,0,0,1], "BMA/SPIN.jpg"],
     
   [1, "Smile(Acoustic)",                      [0,0,0,0,0,0,0,0,0,0,0,0,1], "BMA/Acoustic.jpg"],
   [1, "At the drop of a hat(Acoustic)",       [0,0,0,0,0,0,0,0,0,0,0,0,1], "BMA/Acoustic.jpg"],
